@@ -172,7 +172,7 @@ module.exports = {
      * The following property can be used to listen on a specific interface. For
      * example, the following would only allow connections from the local machine.
      */
-    //uiHost: "127.0.0.1",
+    uiHost: "127.0.0.1",
 
     /** The maximum size of HTTP request that will be accepted by the runtime api.
      * Default: 5mb
@@ -221,8 +221,8 @@ module.exports = {
      * details on its contents. The following is a basic permissive set of options:
      */
     //httpNodeCors: {
-    //    origin: "*",
-    //    methods: "GET,PUT,POST,DELETE"
+        origin: "*",
+        methods: "GET,PUT,POST,DELETE"
     //},
 
     /** If you need to set an http proxy please set an environment variable
