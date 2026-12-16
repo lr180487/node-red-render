@@ -83,25 +83,26 @@ module.exports = {
     //        permissions: "*"
     //    }]
     //},
-	adminAuth: {
-	    type: "credentials",
+	/**
+	*adminAuth: {
+	  *  type: "credentials",
 	
-	    sessionExpiryTime: 360000,
-	
-	    users: [
-	        {
-	            username: "nr_admin",
-	            password: "$2y$08$eq7Y.Xkgu3qNF5qDWiaCb.xNqy1cpCsekj0iwTXhey0TNOHRLBcgq",
-	            permissions: "*"
-	        },
-	        {
-	            username: "nr_auditor",
-	            password: "$2y$08$/Qvhu5KEepK8lELlLPTTquZXL5sOp9UzoXqVIG6iQF6KA2n2I5Ur2",
-	            permissions: "read"
-	        }
-	    ]
-	},
-
+	   * sessionExpiryTime: 360000,
+	  *
+	   * users: [
+	   *     {
+	   *         username: "nr_admin",
+	   *         password: "$2y$08$eq7Y.Xkgu3qNF5qDWiaCb.xNqy1cpCsekj0iwTXhey0TNOHRLBcgq",
+	   *         permissions: "*"
+	   *     },
+	   *     {
+	  *          username: "nr_auditor",
+	 *           password: "$2y$08$/Qvhu5KEepK8lELlLPTTquZXL5sOp9UzoXqVIG6iQF6KA2n2I5Ur2",
+	*      permissions: "read"
+	 *       }
+	 *   ]
+	*},
+    */
 
     /** The following property can be used to enable HTTPS
      * This property can be either an object, containing both a (private) key
